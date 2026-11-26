@@ -306,10 +306,10 @@ flutter test
 
 ## 👨‍💻 Author & Maintainer
 
-**Saket Kumar** ([@Saket207](https://github.com/Saket207))
-- **GitHub:** [https://github.com/Saket207](https://github.com/Saket207)
-- **Repository:** [https://github.com/Saket207/NeuroSense](https://github.com/Saket207/NeuroSense)
-- **Contact:** saketk207@gmail.com
+**Mitul Nigam** ([@mitulnigam](https://github.com/mitulnigam))
+- **GitHub:** [https://github.com/mitulnigam](https://github.com/mitulnigam)
+- **Repository:** [https://github.com/mitulnigam/NeuroSense](https://github.com/mitulnigam/NeuroSense)
+- **Contact:** mitulnigam@gmail.com
 
 ---
 
